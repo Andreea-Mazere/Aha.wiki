@@ -1,1 +1,2 @@
-Practice idea# 
+[Hannah] 
+> For reading, what I would like to find would be an app which shows a word (or more advanced, a sentance) which they have to read, with several pictures and they have to choose the right picture
