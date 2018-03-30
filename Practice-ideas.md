@@ -17,3 +17,9 @@
 1. Match the sentences or, more advanced, the short stories with several pictures
 [Hannah] 
 > For reading, what I would like to find would be an app which shows a word (or more advanced, a sentance) which they have to read, with several pictures and they have to choose the right picture
+
+# Games
+1. hear part of a song, put the lyrics in the correct order
+1. break stream of letters into words
+1. toate cuvintele și imaginile exersate de întors și jucat memory cu ele
+1. de făcut pereche între setul de cărți din mână și cuvintele afișate
